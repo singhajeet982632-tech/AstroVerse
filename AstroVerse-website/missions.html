@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Important past, present and planned space missions.">
+  <title>Space Missions | AstroVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">Astro<span>Verse</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="missions.html" class="active" aria-current="page">Missions</a></li>
+        <li><a href="satellites.html">Satellites</a></li>
+        <li><a href="astronauts.html">Astronauts</a></li>
+        <li><a href="learn.html">Learn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="container page-head">
+      <h1>Space Missions</h1>
+      <p class="lead">Search or filter some important missions. Years in the labels show the launch year.</p>
+    </div>
+    <section class="container">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search missions" aria-label="Search missions">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="human">Crewed</button>
+        <button type="button" class="filter" data-filter="moon">Moon</button>
+        <button type="button" class="filter" data-filter="planet">Mars</button>
+        <button type="button" class="filter" data-filter="deep">Sun and deep space</button>
+      </div>
+      <div class="grid">
+        <article class="card item" data-category="human">
+          <span class="tag">Crewed | NASA | 1969</span>
+          <h3>Apollo 11</h3>
+          <p>First crewed Moon landing.</p>
+          <p class="more">Neil Armstrong and Buzz Aldrin walked on the Moon while Michael Collins remained in lunar
+            orbit.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="human">
+          <span class="tag">Crewed | NASA | 2026</span>
+          <h3>Artemis II</h3>
+          <p>Crewed flight around the Moon.</p>
+          <p class="more">Launched on 1 April and splashed down on 10 April 2026. It did not land. It was the first
+            crewed trip to the Moon's vicinity since 1972.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="moon">
+          <span class="tag">Moon | ISRO | 2008</span>
+          <h3>Chandrayaan-1</h3>
+          <p>India's first mission to the Moon.</p>
+          <p class="more">Its data, including from a NASA instrument on board, helped confirm water-related molecules on
+            the lunar surface.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="moon">
+          <span class="tag">Moon | ISRO | 2023</span>
+          <h3>Chandrayaan-3</h3>
+          <p>India's first successful soft landing on the Moon.</p>
+          <p class="more">The Vikram lander touched down on 23 August 2023 and deployed the Pragyan rover.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="planet">
+          <span class="tag">Mars | ISRO | 2013</span>
+          <h3>Mars Orbiter Mission</h3>
+          <p>India's first mission to Mars.</p>
+          <p class="more">Also called Mangalyaan, it entered Mars orbit on 24 September 2014. India succeeded on its
+            first attempt.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="planet">
+          <span class="tag">Mars | NASA | 2020</span>
+          <h3>Perseverance</h3>
+          <p>A rover studying an ancient Martian crater.</p>
+          <p class="more">It landed in Jezero Crater in February 2021 and collects rock samples. It carried the
+            Ingenuity helicopter.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="deep">
+          <span class="tag">Deep space | NASA | 1977</span>
+          <h3>Voyager 1</h3>
+          <p>The most distant human-made object.</p>
+          <p class="more">It flew past Jupiter and Saturn and entered interstellar space in 2012.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="deep">
+          <span class="tag">Sun | ISRO | 2023</span>
+          <h3>Aditya-L1</h3>
+          <p>India's first space-based solar observatory.</p>
+          <p class="more">It studies the Sun from a halo orbit around the Sun-Earth L1 point, reached in January 2024.
+          </p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="deep">
+          <span class="tag">Jupiter | NASA | 2024</span>
+          <h3>Europa Clipper</h3>
+          <p>A mission to study Jupiter's moon Europa.</p>
+          <p class="more">It is due to reach the Jupiter system in 2030 to investigate whether Europa could support
+            life.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+      </div>
+      <p id="empty" class="empty hidden">No results found. Try another word or filter.</p>
+    </section>
+    <section class="container">
+      <h2>What is coming next</h2>
+      <ul class="timeline">
+        <li><strong>Gaganyaan G1:</strong> ISRO's uncrewed test flight carrying the Vyommitra robot. Reports in November
+          2026 differed between a December 2026 target and a slip to February 2027 or later. Check ISRO for the current
+          date.</li>
+        <li><strong>Artemis III (planned 2027):</strong> A crewed test in Earth orbit of docking with commercial Moon
+          landers.</li>
+        <li><strong>Artemis IV (planned 2028):</strong> A planned crewed landing on the Moon.</li>
+      </ul>
+    </section>
+    <section class="container">
+      <p class="lead">Many missions depend on spacecraft that relay data and observe from orbit.</p>
+      <div class="actions"><a class="btn" href="satellites.html">Next: Satellites</a></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p><a href="index.html">Home</a> | <a href="missions.html">Missions</a> | <a href="satellites.html">Satellites</a>
+        | <a href="astronauts.html">Astronauts</a> | <a href="learn.html">Learn</a></p>
+      <p>&copy; <span id="year">2026</span> AstroVerse. An educational project. Content last reviewed December 2026.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

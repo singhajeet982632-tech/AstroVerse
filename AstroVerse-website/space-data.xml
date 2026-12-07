@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<spaceExploration>
+
+    <missions>
+        <mission id="M01" category="crewed">
+            <name>Apollo 11</name>
+            <agency>NASA</agency>
+            <launchYear>1969</launchYear>
+            <description>First crewed Moon landing.</description>
+        </mission>
+        <mission id="M02" category="moon">
+            <name>Chandrayaan-3</name>
+            <agency>ISRO</agency>
+            <launchYear>2023</launchYear>
+            <description>India's first successful soft landing on the Moon.</description>
+        </mission>
+        <mission id="M03" category="crewed">
+            <name>Artemis II</name>
+            <agency>NASA</agency>
+            <launchYear>2026</launchYear>
+            <description>Crewed flight around the Moon.</description>
+        </mission>
+    </missions>
+
+    <satellites>
+        <satellite id="S01">
+            <name>Aryabhata</name>
+            <country>India</country>
+            <launchYear>1975</launchYear>
+            <purpose>Scientific research</purpose>
+        </satellite>
+        <satellite id="S02">
+            <name>Sputnik 1</name>
+            <country>USSR</country>
+            <launchYear>1957</launchYear>
+            <purpose>First artificial satellite</purpose>
+        </satellite>
+    </satellites>
+
+    <astronauts>
+        <astronaut id="A01">
+            <name>Rakesh Sharma</name>
+            <country>India</country>
+            <achievement>First Indian citizen in space</achievement>
+        </astronaut>
+        <astronaut id="A02">
+            <name>Yuri Gagarin</name>
+            <country>USSR</country>
+            <achievement>First human in space</achievement>
+        </astronaut>
+    </astronauts>
+
+    <education>
+        <topic id="E01">
+            <title>Light-year</title>
+            <content>The distance light travels in one year, about 9.46 trillion km.</content>
+        </topic>
+        <topic id="E02">
+            <title>Escape velocity</title>
+            <content>From Earth's surface it is about 11.2 km per second, ignoring air resistance and further thrust.</content>
+        </topic>
+    </education>
+
+</spaceExploration>

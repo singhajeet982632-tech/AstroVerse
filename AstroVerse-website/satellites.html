@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Satellite types, orbits and famous spacecraft.">
+  <title>Satellites | AstroVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">Astro<span>Verse</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="missions.html">Missions</a></li>
+        <li><a href="satellites.html" class="active" aria-current="page">Satellites</a></li>
+        <li><a href="astronauts.html">Astronauts</a></li>
+        <li><a href="learn.html">Learn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="container page-head">
+      <h1>Satellites</h1>
+      <p class="lead">Spacecraft in orbit help us communicate, navigate, forecast weather and study the universe.</p>
+    </div>
+    <section class="container">
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search satellites" aria-label="Search satellites">
+        <button type="button" class="filter active" data-filter="all">All</button>
+        <button type="button" class="filter" data-filter="india">Indian and joint</button>
+        <button type="button" class="filter" data-filter="science">Telescopes</button>
+        <button type="button" class="filter" data-filter="service">Services and stations</button>
+        <button type="button" class="filter" data-filter="history">History</button>
+      </div>
+      <div class="grid">
+        <article class="card item" data-category="india">
+          <span class="tag">Science | India | 1975</span>
+          <h3>Aryabhata</h3>
+          <p>India's first satellite.</p>
+          <p class="more">It was built by ISRO and launched by a Soviet rocket on 19 April 1975.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="india">
+          <span class="tag">Earth observation | India and USA | 2025</span>
+          <h3>NISAR</h3>
+          <p>A joint NASA and ISRO radar satellite.</p>
+          <p class="more">Launched in July 2025, it uses two radar frequencies to track changes in land and ice.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="science">
+          <span class="tag">Telescope | NASA and ESA | 1990</span>
+          <h3>Hubble Space Telescope</h3>
+          <p>An observatory in low Earth orbit.</p>
+          <p class="more">It observes mainly in visible and ultraviolet light, with some near-infrared coverage.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="science">
+          <span class="tag">Telescope | NASA, ESA, CSA | 2021</span>
+          <h3>James Webb Space Telescope</h3>
+          <p>A large infrared observatory.</p>
+          <p class="more">It operates around the Sun-Earth L2 point, about 1.5 million km from Earth.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="history">
+          <span class="tag">History | USSR | 1957</span>
+          <h3>Sputnik 1</h3>
+          <p>The first artificial satellite.</p>
+          <p class="more">Launched on 4 October 1957, its radio signals marked the start of the Space Age.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="service">
+          <span class="tag">Navigation | USA</span>
+          <h3>GPS</h3>
+          <p>A satellite system for position and time.</p>
+          <p class="more">Receivers work out their location using timing signals from several satellites.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="india">
+          <span class="tag">Navigation | India</span>
+          <h3>NavIC</h3>
+          <p>India's regional navigation system.</p>
+          <p class="more">It is designed to serve India and the surrounding region.</p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+        <article class="card item" data-category="service">
+          <span class="tag">Space station | International</span>
+          <h3>International Space Station</h3>
+          <p>A crewed laboratory orbiting Earth.</p>
+          <p class="more">It is an artificial satellite too. People have lived aboard continuously since November 2000.
+          </p>
+          <button type="button" class="link-btn" aria-expanded="false">Read more</button>
+        </article>
+      </div>
+      <p id="empty" class="empty hidden">No results found. Try another word or filter.</p>
+    </section>
+    <section class="container">
+      <h2>Common orbits</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Orbit</th>
+            <th>Approximate altitude</th>
+            <th>Typical uses</th>
+          </tr>
+          <tr>
+            <td>Low Earth (LEO)</td>
+            <td>Up to 2,000 km</td>
+            <td>Imaging, space stations, internet satellites</td>
+          </tr>
+          <tr>
+            <td>Medium Earth (MEO)</td>
+            <td>2,000 to below 35,786 km</td>
+            <td>Navigation systems such as GPS</td>
+          </tr>
+          <tr>
+            <td>Geostationary (GEO)</td>
+            <td>35,786 km above the equator</td>
+            <td>Communication and weather monitoring</td>
+          </tr>
+          <tr>
+            <td>Sun-synchronous (a type of LEO)</td>
+            <td>Often 600 to 800 km</td>
+            <td>Earth observation at a consistent local solar time</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+    <section class="container">
+      <h2>How does a satellite stay up?</h2>
+      <p class="lead">Gravity constantly pulls a satellite towards Earth. It also moves sideways so fast that, as it
+        falls, Earth's surface curves away beneath it. In low Earth orbit this speed is about 7.8 km per second.</p>
+    </section>
+    <section class="container">
+      <p class="lead">Some of these spacecraft have people on board.</p>
+      <div class="actions"><a class="btn" href="astronauts.html">Next: Astronauts</a></div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p><a href="index.html">Home</a> | <a href="missions.html">Missions</a> | <a href="satellites.html">Satellites</a>
+        | <a href="astronauts.html">Astronauts</a> | <a href="learn.html">Learn</a></p>
+      <p>&copy; <span id="year">2026</span> AstroVerse. An educational project. Content last reviewed December 2026.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>

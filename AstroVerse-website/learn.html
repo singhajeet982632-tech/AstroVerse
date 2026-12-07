@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Space basics, planet facts, calculator and quiz.">
+  <title>Learning Zone | AstroVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">Astro<span>Verse</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="missions.html">Missions</a></li>
+        <li><a href="satellites.html">Satellites</a></li>
+        <li><a href="astronauts.html">Astronauts</a></li>
+        <li><a href="learn.html" class="active" aria-current="page">Learn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="container page-head">
+      <h1>Learning Zone</h1>
+      <p class="lead">Learn the basics, try the calculator and take the quiz.</p>
+    </div>
+    <section class="container">
+      <h2>Space basics</h2>
+      <details open>
+        <summary>How does a rocket work?</summary>
+        <p>A rocket pushes hot gas backwards at high speed, and the gas pushes the rocket forwards. This is Newton's
+          third law. It carries its own oxidiser or gets oxygen from its propellant, so its engines can work in space.
+        </p>
+      </details>
+      <details>
+        <summary>What is orbital velocity?</summary>
+        <p>It is the speed needed to stay in orbit. For a circular orbit, v = &radic;(GM / r), where G is the
+          gravitational constant, M is the planet's mass and r is the distance from its centre.</p>
+      </details>
+      <details>
+        <summary>What is escape velocity?</summary>
+        <p>It is the starting speed needed to escape a body's gravity without further thrust, ignoring air resistance.
+          From Earth's surface it is about 11.2 km per second.</p>
+      </details>
+      <details>
+        <summary>What is a light-year?</summary>
+        <p>It is a unit of distance: how far light travels in one year, about 9.46 trillion km.</p>
+      </details>
+    </section>
+    <section class="container">
+      <h2>The planets</h2>
+      <div class="table-wrap">
+        <table>
+          <tr>
+            <th>Planet</th>
+            <th>Type</th>
+            <th>Orbit period (approx.)</th>
+          </tr>
+          <tr>
+            <td>Mercury</td>
+            <td>Rocky</td>
+            <td>88 days</td>
+          </tr>
+          <tr>
+            <td>Venus</td>
+            <td>Rocky</td>
+            <td>225 days</td>
+          </tr>
+          <tr>
+            <td>Earth</td>
+            <td>Rocky</td>
+            <td>365 days</td>
+          </tr>
+          <tr>
+            <td>Mars</td>
+            <td>Rocky</td>
+            <td>687 days</td>
+          </tr>
+          <tr>
+            <td>Jupiter</td>
+            <td>Gas giant</td>
+            <td>11.9 years</td>
+          </tr>
+          <tr>
+            <td>Saturn</td>
+            <td>Gas giant</td>
+            <td>29.5 years</td>
+          </tr>
+          <tr>
+            <td>Uranus</td>
+            <td>Ice giant</td>
+            <td>84 years</td>
+          </tr>
+          <tr>
+            <td>Neptune</td>
+            <td>Ice giant</td>
+            <td>165 years</td>
+          </tr>
+        </table>
+      </div>
+    </section>
+    <section class="container">
+      <div class="card">
+        <h2>Your weight on other worlds</h2>
+        <form id="weightForm" class="calc" novalidate>
+          <input type="number" id="weight" min="1" step="any" placeholder="Weight on Earth (kg)"
+            aria-label="Weight on Earth in kg">
+          <select id="planet" aria-label="Choose a world">
+            <option value="0.165">the Moon</option>
+            <option value="0.38">Mercury</option>
+            <option value="0.91">Venus</option>
+            <option value="0.38">Mars</option>
+            <option value="2.53">Jupiter</option>
+            <option value="1.07">Saturn</option>
+            <option value="0.89">Uranus</option>
+            <option value="1.14">Neptune</option>
+          </select>
+          <button type="submit" class="btn">Calculate</button>
+        </form>
+        <p id="weightResult" class="result" aria-live="polite"></p>
+      </div>
+    </section>
+    <section class="container">
+      <h2>Space quiz</h2>
+      <div class="card quiz-box" id="quiz">
+        <div class="progress">
+          <div id="bar"></div>
+        </div>
+        <h3 id="question">Please enable JavaScript to take the quiz.</h3>
+        <div id="options"></div>
+        <p id="quizResult" class="result" aria-live="polite"></p>
+        <button type="button" class="btn hidden" id="nextBtn">Next question</button>
+      </div>
+      <p class="lead">Need a hint? Review <a href="missions.html">missions</a>, <a href="satellites.html">satellites</a>
+        and <a href="astronauts.html">astronauts</a>.</p>
+    </section>
+    <section class="container">
+      <h2>Learn more from official sources</h2>
+      <p><a href="https://www.isro.gov.in" target="_blank" rel="noopener">ISRO</a> | <a href="https://www.nasa.gov"
+          target="_blank" rel="noopener">NASA</a> | <a href="https://www.esa.int" target="_blank" rel="noopener">ESA</a>
+      </p>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p><a href="index.html">Home</a> | <a href="missions.html">Missions</a> | <a href="satellites.html">Satellites</a>
+        | <a href="astronauts.html">Astronauts</a> | <a href="learn.html">Learn</a></p>
+      <p>&copy; <span id="year">2026</span> AstroVerse. An educational project. Content last reviewed December 2026.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
