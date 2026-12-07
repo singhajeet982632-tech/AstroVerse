@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Space exploration information: missions, satellites, astronauts and learning.">
+  <title>Home | AstroVerse</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <canvas id="stars" aria-hidden="true"></canvas>
+  <header>
+    <nav class="container nav">
+      <a href="index.html" class="logo">Astro<span>Verse</span></a>
+      <button type="button" class="menu-btn" aria-expanded="false">Menu</button>
+      <ul class="nav-links">
+        <li><a href="index.html" class="active" aria-current="page">Home</a></li>
+        <li><a href="missions.html">Missions</a></li>
+        <li><a href="satellites.html">Satellites</a></li>
+        <li><a href="astronauts.html">Astronauts</a></li>
+        <li><a href="learn.html">Learn</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main>
+    <div class="container hero">
+      <div>
+        <h1>Explore the universe, one mission at a time</h1>
+        <p class="lead">Discover space missions, learn how satellites work, meet astronauts and test your knowledge.</p>
+        <div class="actions">
+          <a class="btn" href="missions.html">View missions</a>
+          <a class="btn outline" href="learn.html">Start learning</a>
+        </div>
+      </div>
+      <div class="planet-scene" aria-hidden="true">
+        <div class="planet"></div>
+        <div class="orbit"></div>
+      </div>
+    </div>
+    <section class="container">
+      <h2>Explore topics</h2>
+      <div class="grid">
+        <a class="card" href="missions.html">
+          <h3>Space Missions</h3>
+          <p>From Apollo 11 to Chandrayaan-3 and Artemis II.</p>
+        </a>
+        <a class="card" href="satellites.html">
+          <h3>Satellites</h3>
+          <p>Types, orbits and well-known spacecraft.</p>
+        </a>
+        <a class="card" href="astronauts.html">
+          <h3>Astronauts</h3>
+          <p>People who expanded the limits of human travel.</p>
+        </a>
+        <a class="card" href="learn.html">
+          <h3>Learning Zone</h3>
+          <p>Basics, a weight calculator and a quiz.</p>
+        </a>
+      </div>
+    </section>
+    <section class="container">
+      <h2>Milestones</h2>
+      <ul class="timeline">
+        <li><strong>1957:</strong> Sputnik 1 becomes the first artificial <a href="satellites.html">satellite</a>.</li>
+        <li><strong>1961:</strong> Yuri Gagarin becomes the first <a href="astronauts.html">human in space</a>.</li>
+        <li><strong>1969:</strong> Apollo 11 lands the first people on the Moon.</li>
+        <li><strong>1975:</strong> India's first satellite, Aryabhata, is launched.</li>
+        <li><strong>2023:</strong> Chandrayaan-3 lands near the Moon's south polar region.</li>
+        <li><strong>2026:</strong> Artemis II carries four astronauts around the Moon and back.</li>
+      </ul>
+    </section>
+    <section class="container">
+      <div class="card">
+        <h2>Did you know?</h2>
+        <p id="fact" aria-live="polite">A day on Venus (one spin) is longer than its year.</p>
+        <div class="actions"><button type="button" class="btn" id="factBtn">Show another fact</button></div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <div class="container">
+      <p><a href="index.html">Home</a> | <a href="missions.html">Missions</a> | <a href="satellites.html">Satellites</a>
+        | <a href="astronauts.html">Astronauts</a> | <a href="learn.html">Learn</a></p>
+      <p>&copy; <span id="year">2026</span> AstroVerse. An educational project. Content last reviewed December 2026.</p>
+    </div>
+  </footer>
+  <script src="script.js"></script>
+</body>
+
+</html>
